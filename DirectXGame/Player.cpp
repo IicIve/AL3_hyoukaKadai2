@@ -27,7 +27,8 @@ void Player::Initialize(KamataEngine::Model* model, uint32_t textureHandle, Kama
 	worldTransform_.rotation_ = {0.0f, 0.0f, 0.0f};
 	worldTransform_.scale_ = {1.0f, 1.0f, 1.0f};
 
-
+	velocity_ = {0.0f, 0.0f, 0.0f};
+	onGround_ = true;
 	isDead_ = false;
 }
 

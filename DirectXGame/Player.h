@@ -37,7 +37,7 @@ private:
 	Camera* camera_ = nullptr;
 	Vector3 velocity_ = {};
 	static inline const float kAcceleration = 0.1f;
-	static inline const float kAttenuation = 0.1f;
+	static inline const float kAttenuation = 0.2f;
 	static inline const float kLimitRunSpeed = 0.7f;
 	LRDirection lrDirection_ = LRDirection::kRight;
 	float turnFirstRotationY_ = 0.0f;
